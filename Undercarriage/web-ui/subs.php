@@ -4,7 +4,7 @@ ini_set("display_errors",1);
 ini_set("display_startup_errors",1);
 error_reporting(E_ALL);
 //---------------------------------------------------------------------------------------------------
-define("VERSION","1.0.5");
+define("VERSION","1.0.6");
 define("DB_HOST","localhost");
 define("DB_NAME","rpismartstill");
 define("DB_USER","rssdbuser");
